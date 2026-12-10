@@ -87,26 +87,26 @@ chatbot/
            PYTHON AI CHATBOT
 ========================================
 
-Enter your name: Sakthi
+Enter your name: Thrisanth
 
-Welcome Sakthi!
+Welcome Thrisanth!
 Ask me anything. Type 'exit' to quit.
 
-Sakthi: What is Generative AI?
+Thrisanth: What is Generative AI?
 
 AI:
 Generative AI is a type of artificial
 intelligence that creates new content
 such as text, images, audio and code.
 
-Sakthi: Give me three real-world applications.
+Thrisanth: Give me three real-world applications.
 
 AI:
 1. AI chatbots
 2. Image generation
 3. Code generation
 
-Sakthi: exit
+Thrisanth: exit
 
 Thank you for using the chatbot!
 ```
